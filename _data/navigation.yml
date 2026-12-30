@@ -23,8 +23,8 @@ main:
   - title: "CV"
     url: /files/cv.pdf
   
-  - title: "Blog"
-    url: https://substack.com/@prroy
+  # - title: "Blog"
+  #   url: https://substack.com/@prroy
     
   # - title: "CV"
   #   url: /cv-json/
